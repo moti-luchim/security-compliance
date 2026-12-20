@@ -1607,6 +1607,30 @@
         "SKILL_HE.md",
         "references/legislation-index.md"
       ]
+    },
+    {
+      "claim_id": "israeli-judgments-database-citation-19-1-3",
+      "claim": "Uniform Citation Rules 19.1.3: the ordinary database citation format places the pinpoint before the parentheses holding the database name and full decision date.",
+      "source_url": "https://law.tau.ac.il/sites/law.tau.ac.il/files/media_server/law_heb/izkur/izkur2021html.htm",
+      "raw_snippet": "[, הפניה ספציפית] ([שם המאגר] [תאריך לועזי מלא של מתן פסק הדין])",
+      "fetched_at": "2026-12-08",
+      "appears_in": [
+        "references/purposive-interpretation-and-citation.md"
+      ],
+      "verified_via": "Uniform Citation Rules 19.1.3, end of the published citation formula",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "claim_id": "israeli-judgments-print-citation-preferred-19-1-1",
+      "claim": "Uniform Citation Rules 19.1.1 prefer citing a judgment's print publication to citing its database publication.",
+      "source_url": "https://law.tau.ac.il/sites/law.tau.ac.il/files/media_server/law_heb/izkur/izkur2021html.htm",
+      "raw_snippet": "יש להעדיף הפניה לפרסום מודפס של פסק הדין",
+      "fetched_at": "2026-12-08",
+      "appears_in": [
+        "references/purposive-interpretation-and-citation.md"
+      ],
+      "verified_via": "Uniform Citation Rules 19.1.1",
+      "verified_at": "2026-12-08"
     }
   ]
 }
