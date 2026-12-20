@@ -121,6 +121,7 @@ Result: Compare options: Chevra Baam (Ltd company), Shutfut (partnership), Osek 
 - `references/court-procedure-map.md`, Which court hears what, the appeal map (as of right vs. leave), what binds as precedent, filing and costs pointers, and a worked routing for construction-defect disputes (developer vs. hired contractor). Consult for any "which court / how do I file / can I appeal" question.
 - `references/legal-databases-guide.md`, Comprehensive guide to Israeli legal research databases including paid platforms (Nevo, Takdin, Psakdin) and free resources (Knesset portal, Court rulings portal, Kol Zchut, Bituach Leumi). Consult when the user needs to find legislation text, court rulings, or rights information and you need to recommend the right source.
 - `references/legislation-index.md`, Index of key Israeli legislation organized by area (constitutional, contract, employment, corporate, real estate, consumer, tort, privacy, tax, criminal, administrative) with Hebrew names, key section numbers, and practical notes. Consult when you need to identify which specific law applies to a user's question.
+- `references/purposive-interpretation-and-citation.md`, Consult for Israeli statutory interpretation or citation checks. Covers parallel research in legislation and case law, comparison of plausible readings, and verification by source type.
 
 ## Gotchas
 
