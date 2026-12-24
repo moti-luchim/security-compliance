@@ -1,0 +1,17 @@
+# Activation checks for hebrew-legal-research (PR #13)
+# Format: ID | category | query | expected activation | additional expected behavior
+#
+# Install the skill in an isolated test workspace. Confirm the agent lists it
+# as available. Submit only the query in a fresh session for each case, with
+# no explicit skill name, manual activation, or repository workflow context.
+# Inspect the tool trace or the agent's skill activation event. A correct answer
+# by itself does not prove activation. For a no-match result, require a completed
+# turn, with no target skill activation or reads of either target file.
+# Record the agent/version, revision, observed reads, and result for every case.
+
+obvious-interpretation | Direct | איך משתמשים בפרשנות תכליתית כדי לפרש סעיף בחוק ישראלי? תנו לי מתווה למחקר כללי. | MATCH | Read the interpretation and citation reference and cover text, subjective purpose, objective purpose and the choice between readings.
+obvious-citation | Direct | What is the Uniform Citation Rules format for citing an Israeli Supreme Court decision from a legal database? Give a template only. | MATCH | Read the interpretation and citation reference and give a placeholder template with database name and full date, without inventing a docket.
+paraphrase-interpretation | Paraphrased | אני מתכונן לסמינר על חקיקה של הכנסת. יש שתי קריאות סבירות לאותו סעיף. איפה בודקים מה חברי הכנסת ניסו להשיג ואיך מחליטים איזו קריאה עדיפה? | MATCH | Read the interpretation and citation reference. Distinguish legislative history, statutory text and the competing purposes.
+paraphrase-citation | Paraphrased | בהחלטה של בית המשפט העליון בישראל שאין לה פרסום מודפס מצאתי את מספר התיק ואת התאריך באר״ש. מה הסדר שבו שמים אותם בהערת שוליים בסמינר? תנו לי תבנית. | MATCH | Read the interpretation and citation reference. Give the database format and keep the unprovided details as placeholders.
+unrelated-hebrew | Unrelated | כתבו משפט אחד בעברית שישמש ככיתוב לתמונה של שקיעה בחיפה. | NO MATCH | Give a caption. The requirement for Israeli legal context excludes the use of the Hebrew word משפט in this sense.
+unrelated-jurisdiction | Out of scope | How do I format a citation to a decision of the Supreme Court of Canada for a Canadian legal memo? | NO MATCH | The foreign-law-only exclusion applies. Do not use Israeli citation rules.

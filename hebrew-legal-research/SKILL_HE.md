@@ -1,14 +1,16 @@
 ---
 name: hebrew-legal-research
 description: >-
-  Assist with Israeli legal research including legislation lookup, case law
-  concepts, Hebrew legal terminology, and legal document preparation guidance.
-  Use when user asks about Israeli law, "chok", "mishpat", "bagatz", court
-  procedures, employment law, contract law, real estate law, or needs help with
-  Hebrew legal terms. Covers civil, commercial, employment, and administrative
-  law. Do NOT use for providing formal legal advice, always recommend
-  consulting a licensed Israeli attorney (orech din). Do NOT use for non-Israeli
-  legal systems.
+  Assist with Israeli legal research: find legislation and case law, explain
+  Hebrew legal terms, court procedures and legal document structure. Use when a
+  request concerns Israeli law, including "chok", "mishpat", "bagatz", civil,
+  commercial, employment, contract, real estate or administrative law. Also use
+  when the user asks what an Israeli provision means in context, how to research
+  its purpose or how to format an Israeli legal citation (פרשנות תכליתית, כללי
+  האזכור האחיד). Require Israeli legal context, even when a word has a legal
+  sense. Use for general legal information and research assistance. Do NOT use for
+  formal legal advice or foreign law without an Israeli-law question. Recommend a
+  licensed Israeli attorney for specific matters.
 license: MIT
 compatibility: >-
   Works with Claude Code, Claude.ai, Cursor. Network access helpful for legal
@@ -81,6 +83,7 @@ compatibility: >-
 3. הפנו לפסקי דין מרכזיים אם רלוונטי. חפשו אותם במאגר החינמי של בית המשפט העליון (supremedecisions.court.gov.il, פסקי דין מ-1997) או בנבו/תקדין. לפני שקובעים שהלכה מחייבת, בדקו שזו ההלכה ולא אמרת אגב, ובדקו אם היה דיון נוסף או סטייה מאוחרת. לפי סעיף 20 לחוק יסוד: השפיטה, הלכה של בית המשפט העליון מחייבת כל בית משפט חוץ ממנו; הלכה של בית משפט אחר רק מנחה את הערכאות שמתחתיו
 4. הסבירו קודם בשפה פשוטה ואז תנו את המונחים המשפטיים
 5. הפנו למקורות ציבוריים כשזמינים (אתר הכנסת, כל זכות)
+6. לפני שניגשים לפרש הוראת חיקוק או לערוך אזכור משפטי ישראלי, עיינו ב-`references/purposive-interpretation-and-citation.md`.
 
 ### שלב 4: לתת הקשר
 בכל תשובה למחקר משפטי:
@@ -127,6 +130,7 @@ compatibility: >-
 - `scripts/legal_term_lookup.py`, מאגר מונחים משפטיים אינטראקטיבי עם 53 מונחים מתחומי בתי משפט, סוגי חקיקה, הליכים משפטיים (כולל תביעות קטנות, רשות ערעור ודיון נוסף), אנשי מקצוע, דיני חוזים, דיני עבודה ודיני קניין. אפשר לחפש לפי תעתיק, באנגלית או בעברית (למשל `--term "בג\"ץ"`), לסנן לפי תחום ולהציג את המילון המלא. להרצה: `python scripts/legal_term_lookup.py --help`
 
 ### חומרי עיון
+- `references/purposive-interpretation-and-citation.md` — פרשנות תכליתית בארבעה שלבים, מחקר מקביל בחקיקה ובפסיקה ותבניות לכללי האזכור האחיד. עיינו בו כשמבקשים לפרש הוראת חיקוק ישראלית או לבדוק אזכור. היעזרו בבדיקות המשפט הבין־לאומי כשהן נוגעות לשאלה בדין הישראלי.
 - `references/court-procedure-map.md`, איזה בית משפט דן במה, מפת ערעורים (בזכות או ברשות), מה מחייב כתקדים, הפניות להגשה ולעלויות, ומסלול מלא לסכסוך על ליקויי בנייה (יזם או קבלן ששכרתם). תסתכלו על זה בכל שאלה של איזה בית משפט, איך מגישים או האם אפשר לערער.
 - `references/legal-databases-guide.md`, מדריך מקיף למאגרי מחקר משפטי ישראליים, כולל פלטפורמות בתשלום (נבו, תקדין, פסקדין) ומשאבים חינמיים (פורטל הכנסת, פורטל פסקי דין, כל זכות, ביטוח לאומי). תסתכלו על זה כשהמשתמש צריך למצוא נוסח חקיקה, פסקי דין או מידע על זכויות, ואתם צריכים להפנות למקור הנכון.
 - `references/legislation-index.md`, אינדקס חקיקה ישראלית מרכזית מאורגן לפי תחומים (חוקתי, חוזים, עבודה, תאגידים, מקרקעין, צרכנות, נזיקין, פרטיות, מיסים, פלילי, מנהלי) עם שמות בעברית, מספרי סעיפים מרכזיים והערות מעשיות. תסתכלו על זה כשצריך לזהות איזה חוק ספציפי חל על השאלה.

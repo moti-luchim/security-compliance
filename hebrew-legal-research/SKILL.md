@@ -1,6 +1,16 @@
 ---
 name: hebrew-legal-research
-description: Assist with Israeli legal research including legislation lookup, case law concepts, Hebrew legal terminology, and legal document preparation guidance. Use when user asks about Israeli law, "chok", "mishpat", "bagatz", court procedures, employment law, contract law, real estate law, or needs help with Hebrew legal terms. Covers civil, commercial, employment, and administrative law. Do NOT use for providing formal legal advice, always recommend consulting a licensed Israeli attorney (orech din). Do NOT use for non-Israeli legal systems.
+description: >-
+  Assist with Israeli legal research: find legislation and case law, explain
+  Hebrew legal terms, court procedures and legal document structure. Use when a
+  request concerns Israeli law, including "chok", "mishpat", "bagatz", civil,
+  commercial, employment, contract, real estate or administrative law. Also use
+  when the user asks what an Israeli provision means in context, how to research
+  its purpose or how to format an Israeli legal citation (פרשנות תכליתית, כללי
+  האזכור האחיד). Require Israeli legal context, even when a word has a legal
+  sense. Use for general legal information and research assistance. Do NOT use for
+  formal legal advice or foreign law without an Israeli-law question. Recommend a
+  licensed Israeli attorney for specific matters.
 license: MIT
 compatibility: Works with Claude Code, Claude.ai, Cursor. Network access helpful for legal database lookups.
 ---
@@ -72,6 +82,7 @@ When researching:
 3. Reference key court rulings (psikot din) if relevant. Find them in the free Supreme Court search (supremedecisions.court.gov.il, rulings from 1997) or Nevo/Takdin. Before calling a holding controlling, check it was the holding and not obiter, and check for a later further hearing (diyun nosaf) or departure. Basic Law: The Judiciary s.20: a Supreme Court holding binds all courts except the Supreme Court; other courts' holdings only guide courts below them
 4. Explain in plain language first, then provide Hebrew legal terms
 5. Link to public sources when available (Knesset website, Kol Zchut)
+6. For statutory interpretation or Israeli citation formatting, read `references/purposive-interpretation-and-citation.md` before drafting.
 
 ### Step 4: Provide Context
 For every legal research response:
@@ -118,6 +129,7 @@ Result: Compare options: Chevra Baam (Ltd company), Shutfut (partnership), Osek 
 - `scripts/legal_term_lookup.py`, Interactive Hebrew legal terminology database with 53 terms covering courts, legislation types, legal proceedings (including small claims, leave to appeal, further hearing), professionals, contract law, employment law, and property law. Look terms up by transliteration, English, or Hebrew (e.g. `--term "בג\"ץ"`); also area-filtered listing and full dictionary display. Run: `python scripts/legal_term_lookup.py --help`
 
 ### References
+- `references/purposive-interpretation-and-citation.md`, Four-step workflow for interpreting Israeli statutes, parallel legislation and case-law research, and Israeli citation patterns. Read for requests to interpret an Israeli provision or check a citation. Use the international-law checks only when they bear on the Israeli question.
 - `references/court-procedure-map.md`, Which court hears what, the appeal map (as of right vs. leave), what binds as precedent, filing and costs pointers, and a worked routing for construction-defect disputes (developer vs. hired contractor). Consult for any "which court / how do I file / can I appeal" question.
 - `references/legal-databases-guide.md`, Comprehensive guide to Israeli legal research databases including paid platforms (Nevo, Takdin, Psakdin) and free resources (Knesset portal, Court rulings portal, Kol Zchut, Bituach Leumi). Consult when the user needs to find legislation text, court rulings, or rights information and you need to recommend the right source.
 - `references/legislation-index.md`, Index of key Israeli legislation organized by area (constitutional, contract, employment, corporate, real estate, consumer, tort, privacy, tax, criminal, administrative) with Hebrew names, key section numbers, and practical notes. Consult when you need to identify which specific law applies to a user's question.
